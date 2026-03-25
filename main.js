@@ -1,10 +1,12 @@
-var swiper = new Swiper(".mySwiper", {
-  loop: true,
-  navigation: {
-    nextEl: ".review-next",
-    prevEl: ".review-prev",
-  },
-});
+if (window.Swiper && document.querySelector(".mySwiper")) {
+  new Swiper(".mySwiper", {
+    loop: true,
+    navigation: {
+      nextEl: ".review-next",
+      prevEl: ".review-prev",
+    },
+  });
+}
 
 document.querySelectorAll(".review-prev, .review-next").forEach(function (arrow) {
   arrow.addEventListener("click", function (event) {
@@ -26,14 +28,19 @@ const mobileMenu = document.querySelector(".mobile-menu");
 const hamburgerIcon = hamburger ? hamburger.querySelector("i") : null;
 const mobileMenuClose = document.querySelector(".mobile-menu-close");
 
-cartIcon.addEventListener('click', () => {
-  cartTab.classList.add('cart-tab-active');
+if (cartIcon && cartTab) {
+  cartIcon.addEventListener('click', (event) => {
+    event.preventDefault();
+    cartTab.classList.add('cart-tab-active');
+  });
+}
 
-});
-
-closeBtn.addEventListener('click', () => {
-  cartTab.classList.remove('cart-tab-active');
-});
+if (closeBtn && cartTab) {
+  closeBtn.addEventListener('click', (event) => {
+    event.preventDefault();
+    cartTab.classList.remove('cart-tab-active');
+  });
+}
 
 const setMobileMenuState = (isOpen) => {
   if (!mobileMenu) return;
@@ -75,13 +82,14 @@ let cartproduct = [];
 
 const updateTotals = () => {
   // Implementation for updating cart totals icons //
+  if (!cartTotal || !cartValue) return;
 
   let totalPrice = 0;
   let totalQuantity = 0;
 
   document.querySelectorAll('.cart-list .item:not(.slide-out)').forEach(item => {
     
-    const quantity = parseInt(item.querySelector('.quantity-value').textContent);
+    const quantity = parseInt(item.querySelector('.quantity-value').textContent, 10);
     const price = parseFloat(item.querySelector('.item-total').textContent.replace('$', ''));
 
     totalPrice += price;
@@ -96,6 +104,7 @@ cartValue.textContent = totalQuantity;
 
 const showCards = () => {
    // Implementation for showing product cards //
+    if (!cardList) return;
 
     productList.forEach(product => {
       // Code to display each product card separately //
@@ -127,6 +136,7 @@ const showCards = () => {
 };
 
 const addToCart = (product) => {
+  if (!cartList) return;
 
   const existingProduct = cartproduct.find(item => item.id === product.id);
   if(existingProduct){
@@ -209,6 +219,9 @@ const initApp = () => {
     .then(data => {
       productList = data;
       showCards();
+    })
+    .catch(error => {
+      console.error('Failed to load product list:', error);
     });
 };
 initApp();

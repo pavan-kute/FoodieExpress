@@ -3,10 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Foodie Websites</title>
+    <title>Foodie | Fast Food Delivery</title>
+    <meta name="description" content="Order delicious food online with fast delivery, top-rated meals, and a smooth checkout experience on Foodie.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#F2BD12">
+    <meta property="og:title" content="Foodie | Fast Food Delivery">
+    <meta property="og:description" content="Fresh meals, quick delivery, and an easy ordering experience.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/pk.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Foodie | Fast Food Delivery">
+    <meta name="twitter:description" content="Fresh meals, quick delivery, and an easy ordering experience.">
+    <meta name="twitter:image" content="images/pk.png">
+    <link rel="icon" type="image/png" href="images/pk.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
     <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script defer src="main.js"></script>
 </head>
 <body>
@@ -14,7 +32,10 @@
 
      <header class="">
         <nav class="navbar flex between wrapper">
-            <a href="#home" class="logo">Foodie</a>
+            <a href="#home" class="logo">
+                <img src="images/pk.png" alt="PK logo" class="logo-img" decoding="async">
+                <span class="logo-title">Foodie</span>
+            </a>
 
                <!-- DESKTOP MENU -->
             <ul class="navlist flex gap-3">
@@ -80,7 +101,7 @@
                 </div>
                </div>
                <div class="image-container">
-                <img src="images/delivery-boy.png" alt="Delivery">
+                <img src="images/delivery-boy.png" alt="Delivery partner carrying food order" loading="eager" fetchpriority="high" decoding="async">
                </div>
             
             </div>
@@ -97,7 +118,7 @@
              <div class="flex text-center mt-4 gap-4">
                  <div class="service-cart">
                      <div class="images-container">
-                        <img src="images/easy-to-order.png" alt="easy to order">
+                        <img src="images/easy-to-order.png" alt="Easy ordering service icon" loading="lazy" decoding="async">
                      </div>
                      <h3>Easy to Order</h3>
                      <p>You only Need a few steps in ordering food.</p>
@@ -105,7 +126,7 @@
 
                  <div class="service-cart">
                      <div class="images-container">
-                        <img src="images/best-quality.png" alt="best quality">
+                        <img src="images/best-quality.png" alt="Best quality food icon" loading="lazy" decoding="async">
                      </div>
                      <h3>Best Quality</h3>
                      <p> Not only fast for us in quality is also number one.</p>
@@ -113,7 +134,7 @@
 
                  <div class="service-cart">
                      <div class="images-container">
-                        <img src="images/fast-delivery.png" alt="fast delivery">
+                        <img src="images/fast-delivery.png" alt="Fast delivery icon" loading="lazy" decoding="async">
                      </div>
                      <h3>Fast Delivery</h3>
                      <p> Delivery that is always onetime even faster.</p>
@@ -124,7 +145,6 @@
          </section>
 
          <section id="menu">
-              <div class="wrapper p-top">
             <div class="wrapper p-top">
              <div class="text-center">
                 <h5>Our Menu</h5>
@@ -185,7 +205,7 @@
          <section id="about">
             <div class="wrapper p-top flex gap-3">
                <div class="image-container">
-                    <img class="review-boy-image" src="images/gaurav.png" alt="Gaurav">
+                    <img class="review-boy-image" src="images/gaurav.png" alt="Customer portrait" loading="lazy" decoding="async">
                </div>
 
                <div class="content">
@@ -198,7 +218,7 @@
                     <div class="swiper-slide">
                         <div class="flex gap-2">
                             <div class="profile">
-                                <img src="images/profile1.jpeg" alt="profile">
+                                <img src="images/profile1.jpeg" alt="Guy Hawkins profile photo" loading="lazy" decoding="async">
                             </div>
                             <div>
                                 <h4>Guy Hawkins</h4>
@@ -218,7 +238,7 @@
                 <div class="swiper-slide">
                         <div class="flex gap-2">
                             <div class="profile">
-                                <img src="images/profile2.jpeg" alt="profile">
+                                <img src="images/profile2.jpeg" alt="Sophia Anderson profile photo" loading="lazy" decoding="async">
                             </div>
                             <div>
                                 <h4> Sophia Anderson</h4>
@@ -231,14 +251,14 @@
                             </div>
                         </div>
                         <p class="para">
-                        Fresh ingredients, creative menu, and warm service make this spot a hidden gem. Perfect for casual dinners or special nights out. Truly a foodie’s paradise!
+                        Fresh ingredients, creative menu, and warm service make this spot a hidden gem. Perfect for casual dinners or special nights out. Truly a foodie's paradise!
                         </p>
                     </div>  
 
                   <div class="swiper-slide">
                         <div class="flex gap-2">
                             <div class="profile">
-                                <img src="images/profile3.jpeg" alt="profile">
+                                <img src="images/profile3.jpeg" alt="Olivia Smith profile photo" loading="lazy" decoding="async">
                             </div>
                             <div>
                                 <h4> Olivia Smith</h4>
@@ -276,8 +296,8 @@
          <section id="contact">
             <div class="wrapper p-top ">
                 <div class="app-container flex between">   
-                <div class="app-container">
-                       <img src="images/mobile-app.png" alt="mobile">
+                <div class="image-container">
+                       <img src="images/mobile-app.png" alt="Mobile app preview" loading="lazy" decoding="async">
                     </div>
           
                 <div class="content">
@@ -291,13 +311,7 @@
          </section>
 
          
-         <section>
-             
-
-         </section>
-
-
-         <section>
+         <section id="subscribe">
            <div class="wrapper p-top">
            <div class="text-center">
                  <h5>Our Subscribe</h5>
@@ -324,7 +338,10 @@
         <div class="footer-container ">
           <div class="wrapper flex gap-4">
             <div class="footer-wrapper">
-                <a href="#" class="logo">Foodie</a>
+                <a href="#home" class="logo">
+                    <img src="images/pk.png" alt="PK logo" class="logo-img" loading="lazy" decoding="async">
+                    <span class="logo-title">Foodie</span>
+                </a>
             <p class="m-one-half"> We will fill your tummy with delicious <br> food with fast delivery. </p> 
                
             <div class="flex gap-2 m-one-half">
@@ -363,11 +380,5 @@
       </footer>
 
       
-
-
-
-
-
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 </body>
 </html>
