@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie | Sign Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="signup.css">
+    <script defer src="signup.js"></script>
+</head>
+<body>
+    <main class="signup-page">
+        <a href="index.html#home" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back To Home</a>
+
+        <section class="signup-card">
+            <div class="signup-showcase">
+                <img src="images/delivery-boy-with-phone.png" alt="Delivery partner">
+                <h2>Join Foodie Family</h2>
+                <p>Order quickly, track delivery live, and save your favorite meals in one place.</p>
+            </div>
+
+            <form class="signup-form">
+                <h1>Create Account</h1>
+                <p class="subtext">Start your foodie journey in less than 1 minute.</p>
+
+                <div class="field-grid">
+                    <label class="field">
+                        Full Name
+                        <input type="text" name="full_name" placeholder="Example: Gaurav Kumar" minlength="3" autocomplete="name" required>
+                    </label>
+
+                    <label class="field">
+                        Phone Number
+                        <input type="tel" name="phone" placeholder="Example: 9876543210" pattern="[0-9]{10}" title="Enter 10 digit phone number" autocomplete="tel" required>
+                    </label>
+                </div>
+
+                <label class="field">
+                    Email Address
+                    <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                </label>
+
+                <div class="field-grid">
+                    <label class="field">
+                        Password
+                        <input type="password" id="password" name="password" placeholder="Create password" minlength="6" required>
+                    </label>
+
+                    <label class="field">
+                        Confirm Password
+                        <input type="password" id="confirmPassword" name="confirm_password" placeholder="Confirm password" minlength="6" required>
+                    </label>
+                </div>
+
+                <label class="terms">
+                    <input type="checkbox" name="terms_agree" required>
+                    I agree to all terms and conditions.
+                </label>
+
+                <button type="submit" class="signup-btn">Create Account</button>
+                <p class="signin-note">Already have an account? <a href="signin.html">Sign In</a></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
